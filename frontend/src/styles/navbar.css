@@ -1,0 +1,42 @@
+.navbar {
+    position: fixed;        /* fixa no topo */
+    top: 0;
+    left: 0;
+    width: 100%;            /* ocupa toda largura */
+  
+    display: flex;
+    justify-content: center; /* centraliza os links */
+    align-items: center;
+    gap: 40px;
+  
+    background: rgba(12, 75, 192, 0.8);
+    padding: 15px 0;
+  
+    backdrop-filter: blur(10px);
+    z-index: 1000;          /* fica acima de tudo */
+  }
+  
+  /* LINKS */
+  .navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    font-size: 16px;
+  }
+  
+  /* LINHA ANIMADA */
+  .navbar a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: #ffffff;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+  }
+  
+  .navbar a:hover::after {
+    width: 100%;
+  }

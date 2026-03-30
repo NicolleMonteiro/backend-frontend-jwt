@@ -1,0 +1,59 @@
+/* Container principal que centraliza o conteúdo */
+.home-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 80px); /* Ajustado para dar espaço à navbar */
+    background-color: #ffffff; /* Fundo totalmente branco */
+    padding: 20px;
+}
+
+/* O card de login */
+.home-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    background-color: #ffffff;
+    border: 1px solid #eee; /* Borda bem fina para separar do fundo se necessário */
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05); /* Sombra muito leve e elegante */
+    text-align: center;
+}
+
+/* Título estilo portal Terra */
+.home-title {
+    color: #ee6c00; /* Laranja característico */
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo azulado como no seu exemplo original */
+.home-subtitle {
+    color: rgba(12, 75, 192, 0.8);
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Agrupamento dos elementos do formulário */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espaço entre inputs */
+}
+
+/* Estilização do botão para ocupar largura total */
+.btn-entrar {
+    width: 100%;
+    margin-top: 15px;
+    font-size: 16px;
+    padding: 14px;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .home-box {
+        padding: 20px;
+        box-shadow: none; /* Remove sombra em telas pequenas para um look mais flat */
+    }
+}
